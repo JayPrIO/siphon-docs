@@ -2,7 +2,7 @@
 
 The documentation for [Siphon](https://github.com/KaiHiwatari8/homebrew-tap), a macOS app that removes other apps along with the files they leave behind.
 
-Published with GitHub Pages at <https://siphon.jaypr.io>.
+Published with GitHub Pages at <https://siphon.docs.jaypr.io>.
 
 ## Edit a page
 
