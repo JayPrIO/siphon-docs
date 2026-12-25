@@ -2,8 +2,8 @@ title: Siphon
 tagline: Remove Mac apps completely
 description: Siphon removes Mac apps together with the files they leave behind, and clears caches that can be made again.
 lang: en-GB
-repository: KaiHiwatari8/siphon-docs
-tap_url: https://github.com/KaiHiwatari8/homebrew-tap
+repository: JayPrIO/siphon-docs
+tap_url: https://github.com/JayPrIO/homebrew-tap
 permalink: pretty
 markdown: kramdown
 kramdown:

@@ -11,7 +11,7 @@ You need macOS 15 or later, on Apple silicon or Intel.
 ## With Homebrew
 
 ```bash
-brew install --cask kaihiwatari8/tap/siphon
+brew install --cask jayprio/tap/siphon
 ```
 
 Siphon comes from its own tap, not from Homebrew's main collection. Homebrew may ask you to confirm that you trust it. Using the full name, as above, trusts only Siphon and not everything in the tap.
@@ -19,7 +19,7 @@ Siphon comes from its own tap, not from Homebrew's main collection. Homebrew may
 ## Without Homebrew
 
 {: .steps}
-1. Download the latest `Siphon` dmg from the [releases page](https://github.com/KaiHiwatari8/homebrew-tap/releases).
+1. Download the latest `Siphon` dmg from the [releases page](https://github.com/JayPrIO/homebrew-tap/releases).
 2. Open it and drag Siphon into Applications.
 3. Eject the disk image.
 

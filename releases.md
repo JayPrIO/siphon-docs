@@ -4,7 +4,7 @@ description: What changed in each version of Siphon, with checksums.
 ---
 # Release notes
 
-Downloads are on the [releases page](https://github.com/KaiHiwatari8/homebrew-tap/releases).
+Downloads are on the [releases page](https://github.com/JayPrIO/homebrew-tap/releases).
 
 ## 0.1.0
 

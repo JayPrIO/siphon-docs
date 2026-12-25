@@ -50,4 +50,4 @@ Do not empty the Trash. Open **History** and choose **Put Back**. See [Put thing
 
 ## Something else
 
-[Report a problem on GitHub](https://github.com/KaiHiwatari8/homebrew-tap/issues). Include your macOS and Siphon versions and what you expected to happen. Reports are public, so leave out file names you would rather keep private.
+[Report a problem on GitHub](https://github.com/JayPrIO/homebrew-tap/issues). Include your macOS and Siphon versions and what you expected to happen. Reports are public, so leave out file names you would rather keep private.

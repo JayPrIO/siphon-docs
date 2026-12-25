@@ -6,7 +6,7 @@ title: Siphon
 Siphon moves an app to the Trash together with the files it left around your Mac. It shows why each file matched, and you choose what goes.
 
 ```bash
-brew install --cask kaihiwatari8/tap/siphon
+brew install --cask jayprio/tap/siphon
 ```
 
 You can also [download the dmg](install.md#without-homebrew). Siphon needs macOS 15 or later and runs on Apple silicon and Intel.
