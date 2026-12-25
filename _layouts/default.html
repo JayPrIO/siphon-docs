@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  {% seo %}
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="32" height="32">Siphon</a>
+    <div class="search" role="search">
+      <input id="search" type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"
+             data-index="{{ '/search.json' | relative_url }}">
+      <ul id="results" hidden></ul>
+    </div>
+    <a class="get" href="{{ '/install/' | relative_url }}">Install</a>
+  </header>
+  <div class="frame">
+    <details class="menu">
+      <summary>Menu</summary>
+    </details>
+    <nav class="side" aria-label="Docs">
+      {% for group in site.data.nav %}
+      <h2>{{ group.title }}</h2>
+      <ul>
+        {% for item in group.pages %}
+        <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+      {% endfor %}
+    </nav>
+    <main id="content">
+      <article>
+        {% assign assets = '/assets/' | relative_url | prepend: 'src="' %}{{ content | replace: 'src="assets/', assets }}
+      </article>
+      {% assign pages = "" | split: "" %}{% for group in site.data.nav %}{% assign pages = pages | concat: group.pages %}{% endfor %}
+      {% for item in pages %}{% if item.url == page.url %}{% assign here = forloop.index0 %}{% endif %}{% endfor %}
+      {% if here %}
+      {% assign after = here | plus: 1 %}{% assign before = here | minus: 1 %}
+      <nav class="pager" aria-label="Previous and next page">
+        {% if before >= 0 %}<a href="{{ pages[before].url | relative_url }}"><small>Previous</small>{{ pages[before].title }}</a>{% endif %}
+        {% if pages[after] %}<a class="next" href="{{ pages[after].url | relative_url }}"><small>Next</small>{{ pages[after].title }}</a>{% endif %}
+      </nav>
+      {% endif %}
+      <footer>
+        <a href="{{ site.tap_url }}/issues">Report a problem</a>
+        <a href="https://github.com/{{ site.repository }}">Edit these docs</a>
+      </footer>
+    </main>
+  </div>
+  <script src="{{ '/assets/search.js' | relative_url }}" defer></script>
+</body>
+</html>

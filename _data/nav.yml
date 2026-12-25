@@ -1,0 +1,19 @@
+- title: Get started
+  pages:
+    - { title: Overview, url: / }
+    - { title: Install, url: /install/ }
+    - { title: Permissions, url: /permissions/ }
+- title: Use Siphon
+  pages:
+    - { title: Uninstall an app, url: /uninstall/ }
+    - { title: Homebrew apps, url: /homebrew/ }
+    - { title: Clean up caches, url: /clean-up/ }
+    - { title: Put things back, url: /history/ }
+- title: Reference
+  pages:
+    - { title: How matching works, url: /matching/ }
+    - { title: Safety rules, url: /safety/ }
+    - { title: Where Siphon looks, url: /locations/ }
+    - { title: What it cannot remove, url: /limits/ }
+    - { title: Troubleshooting, url: /troubleshooting/ }
+    - { title: Release notes, url: /releases/ }
